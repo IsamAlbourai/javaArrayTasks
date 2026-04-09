@@ -6,7 +6,6 @@ public class Task13 {
         int min = nums[0];
         int max = nums[0];
 
-        // Traverse the array
         for (int i = 0; i < nums.length; i++) {
             if (nums[i] > max) {
                 max = nums[i];
@@ -16,7 +15,6 @@ public class Task13 {
             }
         }
 
-        // Calculate and print the difference
         int result = max - min;
         System.out.println("Big Difference: " + result);
     }
